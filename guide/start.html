@@ -20,49 +20,27 @@
 <link rel="stylesheet" href="site.css">
 <script src="area-form.js"></script>
 <style>
-  .start-gate{width:min(570px,calc(100% - 32px));max-height:calc(100dvh - 32px);margin:auto;padding:0;overflow:auto;border:0;border-radius:28px;background:#fff;color:#082b63;box-shadow:0 26px 70px rgba(0,24,62,.32);}
+  .start-gate{width:360px;max-width:calc(100% - 24px);max-height:calc(100dvh - 24px);margin:auto;padding:0;overflow:auto;border:0;border-radius:28px;background:#fff;color:#082b63;box-shadow:0 26px 70px rgba(0,24,62,.32);}
   .start-gate::backdrop{background:rgba(13,40,79,.58);backdrop-filter:blur(4px);}
-  .start-gate__head{padding:27px 30px 12px;background:#fff;text-align:center;}
-  .start-gate__heading{display:inline-flex;align-items:center;justify-content:center;gap:10px;color:#1a6fd4;}
-  .start-gate__brand-mark{display:block;width:36px;height:36px;flex:0 0 auto;}
-  .start-gate__brand-mark svg{display:block;width:100%;height:100%;}
-  .start-gate__label{margin:0;color:inherit;font-size:17px;font-weight:900;line-height:1.4;letter-spacing:.03em;}
-  .start-gate__body{padding:12px 30px 32px;}
-  .start-gate__notice{margin:0 0 17px;color:#27384f;font-size:13px;font-weight:700;line-height:1.7;text-align:center;}
-  .start-gate__notice strong{color:#ef5a13;font-weight:900;}
-  .start-gate__choices{display:grid;gap:14px;}
-  .start-gate__choice{position:relative;display:grid;width:100%;min-height:100px;grid-template-columns:48px minmax(0,1fr) 18px;gap:14px;align-items:center;padding:15px 18px;border:2px solid #d2dfed;border-radius:11px;background:#f4f8fc;color:#0b326b;font:inherit;text-align:left;cursor:pointer;box-shadow:0 5px 0 #c5d2df;}
+  .start-gate__body{padding:22px 16px 27px;}
+  .start-gate__notice{margin:0 0 14px;color:#27384f;font-size:12px;font-weight:700;line-height:1.7;text-align:center;}
+  .start-gate__choices{display:grid;gap:13px;}
+  .start-gate__choice{position:relative;display:grid;width:100%;min-height:94px;grid-template-columns:44px minmax(0,1fr) 14px;gap:11px;align-items:center;padding:13px 14px;border:2px solid #d2dfed;border-radius:11px;background:#f4f8fc;color:#0b326b;font:inherit;text-align:left;cursor:pointer;box-shadow:0 5px 0 #c5d2df;}
   .start-gate__choice--primary{border-color:#ff9b62;background:#f66713;color:#fff;box-shadow:0 5px 0 #c94a00;}
-  .start-gate__icon{display:grid;width:46px;height:46px;place-items:center;border-radius:50%;background:#1a6fd4;color:#fff;}
+  .start-gate__icon{display:grid;width:42px;height:42px;place-items:center;border-radius:50%;background:#1a6fd4;color:#fff;}
   .start-gate__choice--primary .start-gate__icon{background:#fff;color:#f26722;}
-  .start-gate__icon svg{display:block;width:29px;height:29px;}
+  .start-gate__icon svg{display:block;width:27px;height:27px;}
   .start-gate__copy{display:block;min-width:0;}
   .start-gate__title{display:block;color:inherit;font-size:17px;font-weight:900;line-height:1.42;}
-  .start-gate__choice:not(.start-gate__choice--primary) .start-gate__title{white-space:nowrap;}
-  .start-gate__emphasis{font-size:24px;letter-spacing:.04em;}
-  .start-gate__title-small{font-size:13px;font-weight:700;}
+  .start-gate__choice:not(.start-gate__choice--primary) .start-gate__title{font-size:16px;white-space:nowrap;}
+  .start-gate__emphasis{font-size:21px;letter-spacing:.04em;}
+  .start-gate__title-small{font-size:12px;font-weight:700;}
   .start-gate__description{display:block;margin-top:2px;color:#718197;font-size:11px;font-weight:500;line-height:1.45;}
   .start-gate__choice--primary .start-gate__description{color:#fff;}
   .start-gate__arrow{color:#1470d1;font-size:28px;font-weight:700;line-height:1;}
   .start-gate__choice--primary .start-gate__arrow{color:#fff;}
   .start-gate__choice:hover{filter:brightness(.98);}
   .start-gate__choice:focus-visible{outline:3px solid #ffd82e;outline-offset:3px;}
-  @media(max-width:480px){
-    .start-gate{width:calc(100% - 24px);max-height:calc(100dvh - 24px);}
-    .start-gate__head{padding:26px 22px 11px;}
-    .start-gate__brand-mark{width:31px;height:31px;}
-    .start-gate__label{font-size:16px;}
-    .start-gate__body{padding:11px 16px 27px;}
-    .start-gate__notice{margin-bottom:14px;font-size:12px;}
-    .start-gate__choices{gap:13px;}
-    .start-gate__choice{min-height:94px;grid-template-columns:44px minmax(0,1fr) 14px;gap:11px;padding:13px 14px;}
-    .start-gate__icon{width:42px;height:42px;}
-    .start-gate__icon svg{width:27px;height:27px;}
-    .start-gate__choice:not(.start-gate__choice--primary) .start-gate__title{font-size:16px;}
-    .start-gate__emphasis{font-size:21px;}
-    .start-gate__title-small{font-size:12px;}
-    .start-gate__description{font-size:11px;}
-  }
   @media(max-width:340px){
     .start-gate__choice:not(.start-gate__choice--primary) .start-gate__title{font-size:15px;letter-spacing:-.02em;}
   }
@@ -74,24 +52,8 @@
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
 <dialog class="start-gate" id="startGate" aria-labelledby="startGateTitle">
-  <div class="start-gate__head">
-    <div class="start-gate__heading" id="startGateTitle">
-      <span class="start-gate__brand-mark" aria-hidden="true">
-        <svg viewBox="0 0 48 48" fill="none">
-          <circle cx="24" cy="24" r="21" fill="#1a6fd4"/>
-          <g stroke="#fff" stroke-width="1.6">
-            <circle cx="24" cy="24" r="21"/>
-            <ellipse cx="24" cy="24" rx="9" ry="21"/>
-            <ellipse cx="24" cy="24" rx="17" ry="21"/>
-            <path d="M3 24h42M6.4 13.5h35.2M6.4 34.5h35.2"/>
-          </g>
-        </svg>
-      </span>
-      <p class="start-gate__label">インターネット引越し受付</p>
-    </div>
-  </div>
   <div class="start-gate__body">
-    <p class="start-gate__notice">こちらのサイトは、<strong>新規お申し込み</strong>または<br><strong>お引越し手続き専用</strong>の窓口となっております。</p>
+    <h2 class="start-gate__notice" id="startGateTitle">引越しシーズンは混雑が予想されます。<br>お申し込みはお早めに！</h2>
     <div class="start-gate__choices">
       <button class="start-gate__choice start-gate__choice--primary" type="button" data-start-choice="move">
         <span class="start-gate__icon" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7h23v25H9z"/><path d="M14 13h13M14 18h10M14 23h7"/><path d="m24 34 2.1-7.2L38 14.9l5.1 5.1-11.9 11.9z"/><path d="m35.5 17.5 5 5M24 34l7.2-2.1"/></svg></span>
