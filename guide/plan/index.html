@@ -20,11 +20,12 @@
 <link rel="stylesheet" href="site.css">
 <script src="area-form.js"></script>
 </head>
-<body class="home-page">
+<body class="plan-home">
   <!-- Google Tag Manager (noscript) -->
   <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NBGR5MP9" height="0" width="0"
       style="display:none;visibility:hidden"></iframe></noscript>
   <!-- End Google Tag Manager (noscript) -->
+<div class="plan-layout">
 <div class="page">
 
   <!-- ========== 代理店届出番号バー ========== -->
@@ -73,30 +74,26 @@
 
   <!-- ========== FV（画像） ========== -->
   <!-- 画像を差し替える場合は width / height を実寸に合わせてください -->
-  <h1 class="visually-hidden">インターネット・Wi-Fiの引越し・住所変更。おトクなプランをご案内。</h1>
+  <h1 class="visually-hidden">インターネット・Wi-Fiの引越し・申し込み。おトクなプランをご案内。</h1>
   <a class="fv-link" href="#consultation" aria-label="引越し先のエリア確認フォームへ進む">
     <figure class="fv">
       <img src="img/fv-plan.png"
            alt="WEB受付 最短60秒。10ギガ 最大12か月間 月額2,970円〜。専門スタッフが必要な手続きをご案内。新規やお乗り換えもまとめてサポート。"
-           width="969" height="1622" loading="eager" fetchpriority="high">
+           width="971" height="1619" loading="eager" fetchpriority="high">
     </figure>
   </a>
 
   <section class="fv-carriers" aria-labelledby="fvCarriersTitle">
     <h2 id="fvCarriersTitle">各種インターネット回線に対応</h2>
     <div class="fv-carriers__logos">
-      <img src="img/hikkoshi_FV.png" width="1024" height="1536"
-           alt="" loading="lazy">
-      <div class="fv-carriers__links">
-        <a href="application/softbank-air/" aria-label="SoftBank Airのお申し込みフォームへ"></a>
-        <a href="application/softbank-hikari/" aria-label="SoftBank 光のお申し込みフォームへ"></a>
-        <a href="application/flets/" aria-label="フレッツ光のお申し込みフォームへ"></a>
-        <a href="application/jcom/" aria-label="J:COMのお申し込みフォームへ"></a>
-        <a href="application/docomo-hikari/" aria-label="ドコモ光のお申し込みフォームへ"></a>
-        <a href="application/au-hikari/" aria-label="auひかりのお申し込みフォームへ"></a>
-        <a href="application/biglobe/" aria-label="BIGLOBEのお申し込みフォームへ"></a>
-        <a href="application/sonet/" aria-label="So-net 光のお申し込みフォームへ"></a>
-      </div>
+      <a class="fv-banner fv-banner--docomo" href="application/docomo-hikari/" aria-label="ドコモ光のお申し込みフォームへ"></a>
+      <a class="fv-banner fv-banner--air" href="application/softbank-air/" aria-label="SoftBank Airのお申し込みフォームへ"></a>
+      <a class="fv-banner fv-banner--softbank" href="application/softbank-hikari/" aria-label="SoftBank 光のお申し込みフォームへ"></a>
+      <a class="fv-banner fv-banner--flets" href="application/flets/" aria-label="フレッツ光のお申し込みフォームへ"></a>
+      <a class="fv-banner fv-banner--jcom" href="application/jcom/" aria-label="J:COMのお申し込みフォームへ"></a>
+      <a class="fv-banner fv-banner--au" href="application/au-hikari/" aria-label="auひかりのお申し込みフォームへ"></a>
+      <a class="fv-banner fv-banner--biglobe" href="application/biglobe/" aria-label="BIGLOBEのお申し込みフォームへ"></a>
+      <a class="fv-banner fv-banner--sonet" href="application/sonet/" aria-label="So-net 光のお申し込みフォームへ"></a>
     </div>
     <p>その他の回線もご相談ください</p>
     <a class="fv-carriers__apply" href="application/">
@@ -108,7 +105,7 @@
   </section>
 
   <section class="section area-check" id="consultation" aria-labelledby="consultationTitle">
-    <h2 class="section-title" id="consultationTitle">引越し先のエリアをチェック</h2>
+    <h2 class="section-title" id="consultationTitle">まずは提供エリアを確認</h2>
     <p class="section-lead">ご住所をもとに、利用可能な回線を<br>専門スタッフがお電話でご案内します。</p>
     <form id="consultationForm" action="api/send.php" method="post" novalidate>
       <input type="hidden" name="form_type" value="area">
@@ -123,26 +120,41 @@
     </form>
   </section>
 
-  <section class="pc-carriers" aria-labelledby="pcCarriersTitle">
-    <h2 id="pcCarriersTitle">各種インターネット回線に対応</h2>
-    <div class="pc-carriers__logos">
-      <img src="img/hikkoshi_FV.png" width="1024" height="1536" alt="" loading="lazy">
-      <div class="pc-carriers__links">
-        <a href="application/softbank-air/" aria-label="SoftBank Airのお申し込みフォームへ"></a>
-        <a href="application/softbank-hikari/" aria-label="SoftBank 光のお申し込みフォームへ"></a>
-        <a href="application/flets/" aria-label="フレッツ光のお申し込みフォームへ"></a>
-        <a href="application/jcom/" aria-label="J:COMのお申し込みフォームへ"></a>
-        <a href="application/docomo-hikari/" aria-label="ドコモ光のお申し込みフォームへ"></a>
-        <a href="application/au-hikari/" aria-label="auひかりのお申し込みフォームへ"></a>
-        <a href="application/biglobe/" aria-label="BIGLOBEのお申し込みフォームへ"></a>
-        <a href="application/sonet/" aria-label="So-net 光のお申し込みフォームへ"></a>
+  <section class="plan-promotion" aria-labelledby="planPromotionTitle">
+    <h2 class="plan-promotion__banner" id="planPromotionTitle">
+      <img src="img/plan-benefits-banner.jpg"
+           alt="特典適用で1年間 月額2,970円（税込）～。さらに、最大70,000円キャッシュバック。"
+           width="1341" height="660" loading="lazy" decoding="async">
+    </h2>
+    <details class="plan-promotion__details">
+      <summary>特典料金・適用条件</summary>
+      <div class="plan-promotion__terms">
+        <p>※ ドコモ光の1年まるっと割を適用した場合の料金です。</p>
+        <p>※ 記載の金額は特記がない限り税込です。</p>
+        <p>※ 最大12ヶ月目まで10ギガプランの基本料金が月額2,970円（税込）、13ヶ月目以降は【タイプAの場合】月額6,380円（税込）となります。</p>
+        <p>※ 記載の料金は2年定期契約の場合です。定期契約なしの場合は8,030円（税込）です。「ドコモ光」のご利用料金は、NTTドコモより請求いたします。この料金にGMOとくとくBBのプロバイダー料金（接続アカウント、メールアドレスなど）が含まれております。2年間同一の「ドコモ光」の継続利用が条件となり、当該期間内での解約、定期契約のない料金プランへの変更などの場合、更新期間を除いて5,500円（税込）の解約金がかかります。なお、「ドコモ光」とペア回線（「ドコモ光」と対になる携帯電話回線）の契約期間および更新期間はそれぞれ異なりますので、ご注意ください。</p>
+        <p>※ 10ギガ対応の無線LANルーターをNTTからレンタルする場合は、東日本エリアのお客さまはNTTドコモから、西日本エリアの場合はNTT西日本からの提供となるため、お客さまからNTT西日本にお申込みが必要となります。なお、「ドコモ光 10ギガ」の新規お申込みの場合など、ドコモからNTT西日本へレンタルのお申込み取次が可能です。</p>
       </div>
-    </div>
-    <p>その他の回線もご相談ください</p>
+    </details>
   </section>
 
   <section class="section carrier-guide" aria-labelledby="carrierGuideTitle">
-    <h2 class="carrier-guide__title" id="carrierGuideTitle">ご利用回線によって<br>専門窓口をご案内</h2>
+    <h2 class="carrier-guide__title" id="carrierGuideTitle">各種回線をご案内しております。</h2>
+    <article class="carrier-guide__service" aria-labelledby="docomoTitle" role="link" tabindex="0" data-card-href="application/docomo-hikari/" aria-label="ドコモ光の窓口へ進む">
+      <header class="carrier-guide__header"><p>ドコモのスマホをお使いの方に</p><h3 id="docomoTitle"><span class="fv-carrier-logo fv-carrier-logo--docomo" role="img" aria-label="ドコモ光"></span></h3></header>
+      <ul class="carrier-guide__points"><li>対象スマホとのセット割に対応</li><li>プロバイダー込みの料金プラン</li><li>新規・乗り換えの手続きをご案内</li></ul>
+      <table class="carrier-guide__table">
+        <caption class="visually-hidden">ドコモ光の料金</caption>
+        <tbody>
+          <tr><th scope="row" rowspan="2">通常料金</th><td>戸建</td><td><b>5,720円</b></td></tr>
+          <tr><td>集合住宅</td><td><b>4,400円</b></td></tr>
+          <tr><th scope="row">初期費用</th><td>事務手数料</td><td><b>4,950円</b></td></tr>
+        </tbody>
+      </table>
+      <p class="carrier-guide__note">税込・別途工事費等が必要。セット割には適用条件があります。</p>
+      <a class="carrier-guide__cta" href="application/docomo-hikari/">窓口へ進む <span aria-hidden="true">›</span></a>
+    </article>
+
     <article class="carrier-guide__service" aria-labelledby="softbankTitle" role="link" tabindex="0" data-card-href="application/softbank-hikari/" aria-label="SoftBank 光の窓口へ進む">
       <header class="carrier-guide__header"><p>引越し・住所変更がかんたんにできる</p><h3 id="softbankTitle"><span class="fv-carrier-logo fv-carrier-logo--softbank" role="img" aria-label="SoftBank 光"></span></h3></header>
       <ul class="carrier-guide__points">
@@ -153,9 +165,9 @@
       <table class="carrier-guide__table">
         <caption class="visually-hidden">Softbank 光の料金</caption>
         <tbody>
+          <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>6,050円</b></td></tr>
+          <tr><td>集合住宅</td><td><b>4,510円</b></td></tr>
           <tr><th scope="row">初期費用</th><td>事務手数料</td><td><b>4,950円</b></td></tr>
-          <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>5,720円</b></td></tr>
-          <tr><td>集合住宅</td><td><b>4,180円</b></td></tr>
         </tbody>
       </table>
       <p class="carrier-guide__note">税込・別途工事費等が必要。特典には適用条件があります。</p>
@@ -168,9 +180,9 @@
       <table class="carrier-guide__table">
         <caption class="visually-hidden">BIGLOBE光の料金</caption>
         <tbody>
-          <tr><th scope="row">初期費用</th><td>事務手数料</td><td><b>3,300円</b></td></tr>
           <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>5,478円</b></td></tr>
           <tr><td>集合住宅</td><td><b>4,378円</b></td></tr>
+          <tr><th scope="row">初期費用</th><td>事務手数料</td><td><b>3,300円</b></td></tr>
         </tbody>
       </table>
       <p class="carrier-guide__note">税込・別途工事費等が必要。特典には適用条件があります。</p>
@@ -183,28 +195,13 @@
       <table class="carrier-guide__table">
         <caption class="visually-hidden">フレッツ光の料金</caption>
         <tbody>
-          <tr><th scope="row">初期費用</th><td>契約料</td><td><b>880円</b></td></tr>
           <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>個別案内</b></td></tr>
           <tr><td>集合住宅</td><td><b>個別案内</b></td></tr>
+          <tr><th scope="row">初期費用</th><td>契約料</td><td><b>880円</b></td></tr>
         </tbody>
       </table>
       <p class="carrier-guide__note">税込・契約料はNTT東日本の例。工事費・プロバイダー料は別途。</p>
       <a class="carrier-guide__cta" href="application/flets/">窓口へ進む <span aria-hidden="true">›</span></a>
-    </article>
-
-    <article class="carrier-guide__service" aria-labelledby="docomoTitle" role="link" tabindex="0" data-card-href="application/docomo-hikari/" aria-label="ドコモ光の窓口へ進む">
-      <header class="carrier-guide__header"><p>ドコモのスマホをお使いの方に</p><h3 id="docomoTitle"><span class="fv-carrier-logo fv-carrier-logo--docomo" role="img" aria-label="ドコモ光"></span></h3></header>
-      <ul class="carrier-guide__points"><li>対象スマホとのセット割に対応</li><li>プロバイダー込みの料金プラン</li><li>新規・乗り換えの手続きをご案内</li></ul>
-      <table class="carrier-guide__table">
-        <caption class="visually-hidden">ドコモ光の料金</caption>
-        <tbody>
-          <tr><th scope="row">初期費用</th><td>事務手数料</td><td><b>4,950円</b></td></tr>
-          <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>5,720円</b></td></tr>
-          <tr><td>集合住宅</td><td><b>4,400円</b></td></tr>
-        </tbody>
-      </table>
-      <p class="carrier-guide__note">税込・別途工事費等が必要。セット割には適用条件があります。</p>
-      <a class="carrier-guide__cta" href="application/docomo-hikari/">窓口へ進む <span aria-hidden="true">›</span></a>
     </article>
 
     <article class="carrier-guide__service" aria-labelledby="auTitle" role="link" tabindex="0" data-card-href="application/au-hikari/" aria-label="auひかりの窓口へ進む">
@@ -213,9 +210,9 @@
       <table class="carrier-guide__table">
         <caption class="visually-hidden">auひかりの料金</caption>
         <tbody>
+          <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>5,610円</b></td></tr>
+          <tr><td>集合住宅</td><td><b>4,180円</b></td></tr>
           <tr><th scope="row">初期費用</th><td>登録料</td><td><b>4,950円</b></td></tr>
-          <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>個別案内</b></td></tr>
-          <tr><td>集合住宅</td><td><b>個別案内</b></td></tr>
         </tbody>
       </table>
       <p class="carrier-guide__note">税込・別途工事費等が必要。料金は建物・プランによって異なります。</p>
@@ -228,9 +225,9 @@
       <table class="carrier-guide__table">
         <caption class="visually-hidden">SoftBank Airの料金</caption>
         <tbody>
-          <tr><th scope="row">初期費用</th><td>事務手数料</td><td><b>4,950円</b></td></tr>
           <tr><th scope="row" rowspan="2">月額料金</th><td>戸建</td><td><b>5,368円</b></td></tr>
           <tr><td>集合住宅</td><td><b>5,368円</b></td></tr>
+          <tr><th scope="row">初期費用</th><td>事務手数料</td><td><b>4,950円</b></td></tr>
         </tbody>
       </table>
       <p class="carrier-guide__note">税込・端末代別途。通信状況は住所や設置場所により異なります。</p>
@@ -238,42 +235,9 @@
     </article>
   </section>
 
-  <!-- ========== 特典 ========== -->
-  <section class="section section--tint campaign-section">
-    <section class="campaign-feature" aria-label="インターネットの引越し・住所変更受付とキャッシュバック特典">
-      <p class="campaign-feature__eyebrow">インターネットのお手続き</p>
-      <h2 class="campaign-feature__title">引越し・住所変更を、<br>かんたんに。</h2>
-      <p class="campaign-feature__eligibility">対象のお申し込みで</p>
-      <p class="campaign-feature__offer"><small>最大</small><span class="campaign-feature__price"><strong>70,000</strong><i>円</i></span></p>
-      <p class="campaign-feature__caption">キャッシュバック</p>
-      <p class="campaign-feature__support">新規やお乗り換えもまとめてご案内</p>
-      <div class="cta-stack">
-        <a class="cta cta--primary" href="application/">
-          <span class="cta__label">無料</span>
-          <span class="cta__body">
-            <span class="cta__main">かんたんお申し込み</span>
-            <span class="cta__sub">WEBから24時間受付</span>
-          </span>
-          <svg class="cta__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-            <path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
-        </a>
-        <button class="cta cta--tel" type="button" data-callback aria-haspopup="dialog" aria-controls="callbackDialog">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-            <path d="M6.6 3h2.2c.5 0 .9.3 1 .8l.9 3.3c.1.4 0 .8-.4 1l-1.8 1.3a13 13 0 0 0 5.9 5.9l1.3-1.8c.2-.3.6-.5 1-.4l3.3.9c.5.1.8.5.8 1v2.2c0 1.5-1.2 2.8-2.8 2.8C10.7 20 4 13.3 4 5.8 4 4.2 5.2 3 6.6 3Z"/>
-          </svg>
-          <span class="cta__body">
-            <span class="cta__main">電話相談を予約する</span>
-            <span class="cta__sub">ご希望の時間帯にこちらからお電話</span>
-          </span>
-        </button>
-      </div>
-    </section>
-  </section>
-
-  <!-- ========== 引越しの流れ ========== -->
+  <!-- ========== 開通の流れ ========== -->
   <section class="section section--tint flow-section">
-    <h2 class="section-title" style="margin:4px 0 24px;">引越しの流れ</h2>
+    <h2 class="section-title" style="margin:4px 0 24px;">開通の流れ</h2>
 
     <ol class="flow">
       <li class="flow__item">
@@ -317,12 +281,21 @@
       </li>
     </ol>
 
-    <p class="hint flow-hint">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="#ff6a13" aria-hidden="true">
-        <path d="M12 2.5 13.7 8h5.8l-4.7 3.4 1.8 5.6-4.6-3.5-4.6 3.5 1.8-5.6L4.5 8h5.8L12 2.5Z"/>
+    <p class="flow__lead">開通まで1～２か月かかることもあります。<br><strong>お申し込みはお早めに！</strong></p>
+    <a class="cta cta--primary flow__apply" href="application/">
+      <span class="cta__main">お申し込みフォームへ</span>
+      <svg class="cta__arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="m9 5 7 7-7 7" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
-      最短で当日中に引越し受付が可能です！
-    </p>
+    </a>
+
+    <figure class="wifi-rental">
+      <img src="img/wifi-rental-router-sample.jpg" alt="白い小型のポータブルWi-Fiルーター" width="600" height="400" loading="lazy">
+      <figcaption>
+        <span class="wifi-rental-kicker">開通をお待ちの方へ</span>
+        <strong>無料モバイルWi-Fi<span>レンタル受付中</span></strong>
+      </figcaption>
+    </figure>
   </section>
 
   <!-- ========== STEP5 FAQ ========== -->
@@ -465,31 +438,55 @@
 
 </div>
 
-<dialog class="pc-offer-dialog" id="pcOfferDialog" aria-labelledby="pcOfferTitle" aria-describedby="pcOfferDescription">
-  <div class="pc-offer-dialog__brand">
-    <span class="pc-offer-dialog__brand-mark" aria-hidden="true">
-      <svg viewBox="0 0 48 48" fill="none"><circle cx="24" cy="24" r="21" fill="#1a6fd4"/><g stroke="#fff" stroke-width="1.6"><circle cx="24" cy="24" r="21"/><ellipse cx="24" cy="24" rx="9" ry="21"/><ellipse cx="24" cy="24" rx="17" ry="21"/><path d="M3 24h42M6.4 13.5h35.2M6.4 34.5h35.2"/></g></svg>
-    </span>
-    <strong>インターネット引越し受付</strong>
-    <button class="pc-offer-dialog__close" type="button" aria-label="案内を閉じる">×</button>
-  </div>
-  <div class="pc-offer-dialog__hero">
-    <h2 id="pcOfferTitle">引越し・住所変更手続き</h2>
-    <span class="pc-offer-dialog__illustration" aria-hidden="true">
-      <svg viewBox="0 0 112 64" fill="none"><path d="M8 38h57v16H8z" fill="#fff" opacity=".95"/><path d="M14 25h36l12 13H14z" fill="#8ed2ff"/><path d="M18 29h27v9H18z" fill="#1a6fd4"/><circle cx="24" cy="55" r="7" fill="#fff"/><circle cx="52" cy="55" r="7" fill="#fff"/><rect x="55" y="7" width="42" height="32" rx="2" fill="#fff"/><path d="M51 41h50" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="76" cy="23" r="10" stroke="#1a6fd4" stroke-width="1.6"/><path d="M66 23h20M76 13c3 3 4.5 6.3 4.5 10S79 30 76 33M76 13c-3 3-4.5 6.3-4.5 10S73 30 76 33" stroke="#1a6fd4" stroke-width="1.2"/></svg>
-    </span>
-    <p id="pcOfferDescription"><strong>11月・12月</strong>のインターネット申込手続きは<br>工事が非常に混み合いますので、<br>引越し先が決まり次第、お手続きください。</p>
-  </div>
-  <div class="pc-offer-dialog__actions">
-    <p class="pc-offer-dialog__prompt"><span aria-hidden="true">＼</span> 最短でお手続き可能！ <span aria-hidden="true">／</span></p>
-    <a class="pc-offer-dialog__action pc-offer-dialog__action--web" href="application/" id="pcOfferWeb">
-      <strong>WEBで手続き</strong><small>24時間受付 最短60秒</small>
-    </a>
-    <button class="pc-offer-dialog__action pc-offer-dialog__action--phone" type="button" id="pcOfferPhone">
-      <strong>電話で手続き</strong><small>年中無休・通話無料</small>
-    </button>
-  </div>
-</dialog>
+  <aside class="plan-rail plan-rail--guide" aria-labelledby="planGuideTitle">
+    <div class="plan-rail__card">
+      <details class="plan-rail__disclosure">
+        <summary id="planGuideTitle">開通の流れ</summary>
+        <p class="plan-rail__lead">開通まで1～２か月かかることもあります。<br><strong>お申し込みはお早めに！</strong></p>
+        <ol class="plan-rail__steps" role="list">
+          <li><span class="plan-rail__step-number" aria-hidden="true">01</span><strong>フォーム・電話からお申し込み</strong></li>
+          <li><span class="plan-rail__step-number" aria-hidden="true">02</span><strong>工事の日程調整</strong></li>
+          <li><span class="plan-rail__step-number" aria-hidden="true">03</span><strong>新居でインターネット開通</strong></li>
+        </ol>
+
+        <figure class="wifi-rental">
+          <img src="img/wifi-rental-router-sample.jpg" alt="白い小型のポータブルWi-Fiルーター" width="600" height="400" loading="lazy">
+          <figcaption>
+            <span class="wifi-rental-kicker">開通をお待ちの方へ</span>
+            <strong>無料モバイルWi-Fi<span>レンタル受付中</span></strong>
+          </figcaption>
+        </figure>
+      </details>
+    </div>
+    <a class="plan-rail__link plan-rail__link--support" href="support.html">契約内容の確認・解約はこちら <span aria-hidden="true">›</span></a>
+  </aside>
+
+  <aside class="plan-rail plan-rail--actions" aria-label="お手続きのご案内">
+    <div class="plan-rail__card plan-rail__card--actions">
+      <a class="plan-rail__cta plan-rail__cta--apply" href="application/">
+        <strong>WEBで申し込む</strong>
+        <span class="plan-rail__cta-arrow" aria-hidden="true">›</span>
+      </a>
+      <a class="plan-rail__cta plan-rail__cta--area" href="#consultation">
+        <strong>エリア確認をする</strong>
+        <span class="plan-rail__cta-arrow" aria-hidden="true">›</span>
+      </a>
+    </div>
+    <section class="plan-rail__card" aria-labelledby="planCarriersTitle">
+      <h2 id="planCarriersTitle">各種お申し込み</h2>
+      <div class="plan-rail__carriers">
+        <a class="fv-banner fv-banner--docomo" href="application/docomo-hikari/" aria-label="ドコモ光のお申し込みフォームへ"></a>
+        <a class="fv-banner fv-banner--air" href="application/softbank-air/" aria-label="SoftBank Airのお申し込みフォームへ"></a>
+        <a class="fv-banner fv-banner--softbank" href="application/softbank-hikari/" aria-label="SoftBank 光のお申し込みフォームへ"></a>
+        <a class="fv-banner fv-banner--flets" href="application/flets/" aria-label="フレッツ光のお申し込みフォームへ"></a>
+        <a class="fv-banner fv-banner--jcom" href="application/jcom/" aria-label="J:COMのお申し込みフォームへ"></a>
+        <a class="fv-banner fv-banner--au" href="application/au-hikari/" aria-label="auひかりのお申し込みフォームへ"></a>
+        <a class="fv-banner fv-banner--biglobe" href="application/biglobe/" aria-label="BIGLOBEのお申し込みフォームへ"></a>
+        <a class="fv-banner fv-banner--sonet" href="application/sonet/" aria-label="So-net 光のお申し込みフォームへ"></a>
+      </div>
+    </section>
+  </aside>
+</div>
 
 <dialog class="callback-dialog" id="callbackDialog" aria-labelledby="callbackTitle" aria-describedby="callbackLead">
   <button class="callback-dialog__close" type="button" aria-label="電話予約を閉じる">×</button>
@@ -650,12 +647,6 @@ document.querySelectorAll('.carrier-guide__service[data-card-href]').forEach(fun
   var callbackTime = document.getElementById('callbackTime');
   var callbackError = document.getElementById('callbackError');
   var callbackSubmit = document.getElementById('callbackSubmit');
-  var pcOfferDialog = document.getElementById('pcOfferDialog');
-  var pcOfferWeb = document.getElementById('pcOfferWeb');
-  var pcOfferPhone = document.getElementById('pcOfferPhone');
-  var pcOfferMedia = window.matchMedia('(min-width:900px)');
-  var pcOfferStorageKey = 'internet-hikkoshi-entry:pc-offer-seen';
-  var pcOfferTimer = 0;
   var callbackBusy = false;
   var callbackTrigger = null;
   // 将来、開通状況の確認ステップを戻す場合は true に変更する。
@@ -693,45 +684,6 @@ document.querySelectorAll('.carrier-guide__service[data-card-href]').forEach(fun
   document.querySelectorAll('[data-callback]').forEach(function (trigger) {
     trigger.addEventListener('click', function () { openCallback(trigger); });
   });
-  function hasSeenPcOffer() {
-    try { return sessionStorage.getItem(pcOfferStorageKey) === '1'; } catch (e) { return false; }
-  }
-  function markPcOfferSeen() {
-    try { sessionStorage.setItem(pcOfferStorageKey, '1'); } catch (e) {}
-  }
-  function schedulePcOffer() {
-    window.clearTimeout(pcOfferTimer);
-    if (!pcOfferDialog || !pcOfferMedia.matches || hasSeenPcOffer() || document.body.classList.contains('existing-user')) return;
-    pcOfferTimer = window.setTimeout(function () {
-      if (pcOfferDialog.open || callbackDialog.open || document.body.classList.contains('existing-user')) return;
-      pcOfferDialog.showModal();
-      document.body.classList.add('modal-open');
-      pcOfferWeb.focus();
-    }, 1000);
-  }
-  pcOfferDialog.querySelector('.pc-offer-dialog__close').addEventListener('click', function () { pcOfferDialog.close(); });
-  pcOfferDialog.addEventListener('click', function (event) {
-    if (event.target === pcOfferDialog) pcOfferDialog.close();
-  });
-  pcOfferDialog.addEventListener('close', function () {
-    markPcOfferSeen();
-    if (!callbackDialog.open) document.body.classList.remove('modal-open');
-  });
-  pcOfferWeb.addEventListener('click', markPcOfferSeen);
-  pcOfferPhone.addEventListener('click', function () {
-    markPcOfferSeen();
-    pcOfferDialog.close();
-    window.setTimeout(function () { openCallback(document.querySelector('.header-tel')); }, 0);
-  });
-  pcOfferMedia.addEventListener('change', function () {
-    if (!pcOfferMedia.matches) {
-      window.clearTimeout(pcOfferTimer);
-      if (pcOfferDialog.open) pcOfferDialog.close();
-      return;
-    }
-    schedulePcOffer();
-  });
-  schedulePcOffer();
   callbackDialog.querySelector('.callback-dialog__close').addEventListener('click', function () {
     if (!callbackBusy) callbackDialog.close();
   });
