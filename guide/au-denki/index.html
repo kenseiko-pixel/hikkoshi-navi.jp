@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <!-- Google Tag Manager -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ lp_name: 'au-denki-moving-entry' });
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-NBGR5MP9');
+  </script>
+  <!-- End Google Tag Manager -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="description" content="auでんきの引越し相談窓口。新居での電気の利用開始や、auでんきを引越し先でも継続する場合のお手続きをご案内します。">
+  <title>auでんき 引越し相談窓口｜新居の電気の利用開始・継続</title>
+  <link rel="stylesheet" href="css/styles.css?v=sticky-footer">
+  <script src="js/site.js?v=denki-gtm" defer></script>
+</head>
+<body id="top">
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-NBGR5MP9" height="0" width="0" style="display:none;visibility:hidden" title="Google Tag Manager"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
+  <header class="masthead"><div class="masthead__inner">
+    <a class="wordmark" href="./" aria-label="auでんき 引越し受付.com トップ"><span>auでんき</span><small>引越し受付.com</small></a>
+    <nav aria-label="ページ内メニュー"><a href="#moving">手続きの流れ</a><a href="#faq">よくある質問</a></nav>
+    <a class="button button--small" href="application/">WEBで相談</a>
+  </div></header>
+
+  <div class="desktop-stage">
+    <aside class="rail rail--left" aria-label="引越し前に確認すること">
+      <div class="rail-card">
+        <h2>電気の引越し、<br>まず確認すること</h2>
+        <ol>
+          <li><a href="#area-check">新居の住所</a></li>
+          <li><a href="#service">建物の電気設備</a></li>
+          <li><a href="#moving">利用開始日・停止日</a></li>
+        </ol>
+      </div>
+    </aside>
+    <main class="site-shell" id="main">
+      <div class="operator-bar">au正規取扱店　株式会社新生活ポータル　代理店届出番号：第C2115556</div>
+      <section class="hero" aria-labelledby="hero-title">
+        <h1 class="sr-only" id="hero-title">auでんき 引越し受付窓口</h1>
+        <div class="hero__banner">
+          <img class="hero__image" src="img/au-denki-moving-banner.png" alt="新居の電気準備。エリア確認から利用開始のお申し込みまで。電気やネットをまとめてご用意。最大70,000円キャッシュバック。24時間WEB受付、最短60秒で入力。" width="993" height="1584" fetchpriority="high" aria-describedby="hero-offer-terms">
+          <a class="hero__hit hero__hit--web" href="application/" aria-label="WEBでお申し込み"></a>
+          <a class="hero__hit hero__hit--phone" href="#callback" data-callback aria-label="電話相談を予約、10時から20時、年中無休"></a>
+        </div>
+        <p class="hero__terms" id="hero-offer-terms">※キャッシュバックは対象のauひかり新規お申し込み特典です。<a href="#benefits">特典の詳細</a></p>
+      </section>
+
+      <section class="section area" id="area-check" aria-labelledby="area-title">
+        <h2 id="area-title">まずは提供エリアを確認</h2>
+        <p>新居のご住所をもとに、auでんきの提供状況と必要なお手続きを担当スタッフからご案内します。</p>
+        <ol class="form-progress area-progress" aria-label="エリア確認のステップ">
+          <li data-area-step="1" aria-current="step"><span>1</span>住所</li>
+          <li data-area-step="2"><span>2</span>ご連絡先</li>
+          <li><span>3</span>完了</li>
+        </ol>
+        <form class="area-form" id="area-form" action="api/send.php" method="post" novalidate>
+          <input type="hidden" name="form_type" value="area">
+          <label class="hp-field" aria-hidden="true">この欄は入力不要です<input name="website" tabindex="-1" autocomplete="off"></label>
+          <fieldset id="area-address-step">
+            <legend>引越し先の住所</legend>
+            <label class="field">郵便番号 <b>必須</b><input name="postal" inputmode="numeric" autocomplete="postal-code" pattern="[0-9]{3}-?[0-9]{4}" maxlength="8" placeholder="例）100-0001" required></label>
+            <p class="postal-status" id="area-postal-status" role="status"></p>
+            <label class="field">利用予定住所 <b>必須</b><input name="address" autocomplete="street-address" maxlength="200" placeholder="都道府県・市区町村・番地・建物名" required></label>
+            <button class="button" id="area-next" type="button">次へ進む <span aria-hidden="true">›</span></button>
+          </fieldset>
+          <fieldset id="area-contact-step" hidden>
+            <legend>ご連絡先</legend>
+            <label class="field">お名前 <b>必須</b><input name="name" autocomplete="name" maxlength="50" placeholder="例）山田 太郎" required></label>
+            <label class="field">電話番号 <b>必須</b><input name="tel" type="tel" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="例）09012345678" required></label>
+            <label class="field">ご希望の連絡時間帯 <b>必須</b><select name="preferred_time" required>
+              <option value="">選択してください</option>
+              <option>いつでも</option>
+              <option>10:00〜12:00</option>
+              <option>12:00〜15:00</option>
+              <option>15:00〜18:00</option>
+              <option>18:00〜20:00</option>
+            </select></label>
+            <label class="consent"><input name="consent" type="checkbox" value="yes" required><span><a href="https://shinseikatsu-portal.jp/privacy/" target="_blank" rel="noopener noreferrer">個人情報の取扱い</a>に同意する</span></label>
+            <div class="review__actions">
+              <button class="button button--back" id="area-back" type="button">戻る</button>
+              <button class="button" id="area-submit" type="submit" disabled>提供エリアを確認する <span aria-hidden="true">›</span></button>
+            </div>
+          </fieldset>
+          <p class="form-error" id="area-error" role="alert"></p>
+        </form>
+      </section>
+
+      <section class="section benefits" id="benefits" aria-labelledby="benefits-title">
+        <h2 id="benefits-title">新居の電気もネットも</h2>
+        <div class="benefit-card">
+          <h3>auひかり新規申込特典</h3>
+          <p><strong>最大70,000円</strong> キャッシュバック</p>
+          <p class="note">電気のみのお申し込みは対象外です。<a href="../au/">特典の適用条件を見る</a></p>
+        </div>
+        <a class="button" href="application/?internet=1">電気やネットの相談をする <span aria-hidden="true">›</span></a>
+      </section>
+
+      <section class="section situations" aria-labelledby="situation-title">
+        <h2 id="situation-title">現在のご契約に合わせた手続き</h2>
+        <table class="moving-compare" aria-labelledby="situation-title">
+          <thead><tr><th scope="col">手続き</th><th scope="col">新居で初めて<br>使う方</th><th scope="col">引越し先でも<br>継続する方</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">新居の電気</th><td>auでんきの利用開始を申し込む</td><td>引越し手続きで利用開始日を指定する</td></tr>
+            <tr><th scope="row">旧居の電気</th><td>現在の電力会社へ利用停止を申し込む</td><td>引越し手続きで旧居の利用停止日も指定する</td></tr>
+            <tr><th scope="row">相談</th><td><a class="text-link" href="application/?procedure=new">利用開始を相談</a></td><td><a class="text-link" href="application/?procedure=continue">継続利用を相談</a></td></tr>
+          </tbody>
+        </table>
+        <p class="note">新居のエリアや設備によってはご利用いただけない場合があります。</p>
+      </section>
+
+      <section class="section moving" id="moving" aria-labelledby="moving-title">
+        <h2 id="moving-title">電気の引越し手続きの流れ</h2>
+        <ol class="steps">
+          <li><div><h3>新居の住所と日程を確認</h3><p>新居で電気を使い始める日と、旧居で使い終わる日を確認しておきます。</p></div></li>
+          <li><div><h3>提供状況と手続きを相談</h3><p>新居の住所と現在の契約状況をお伝えください。利用開始・継続に必要なお手続きをご案内します。</p></div></li>
+          <li><div><h3>利用開始日を確認</h3><p>お手続き後の案内で、利用開始日をご確認ください。旧居での停止日も忘れずにご確認ください。</p></div></li>
+        </ol>
+        <aside class="callout"><strong>引越し日が決まったら、お早めに</strong><p>連休やお住まいの設備によって、希望日に利用を開始できない場合があります。</p></aside>
+      </section>
+
+      <section class="section service" id="service" aria-labelledby="service-title">
+        <h2 id="service-title">新居の電気設備を確認</h2>
+        <dl class="service-list">
+          <div><dt>マンション一括受電</dt><dd>建物全体で電気を契約している場合は、個別に申し込めません。管理会社などにご確認ください。</dd></div>
+          <div><dt>オール電化</dt><dd>新居がオール電化の場合、地域や設備によって利用できるプランが異なります。</dd></div>
+        </dl>
+      </section>
+
+      <section class="section faq" id="faq" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+        <details><summary>引越し先でもauでんきを使えますか？</summary><p>新居が提供エリア内で、建物や契約が対象であれば、継続できる場合があります。一括受電の集合住宅などはお申し込みいただけません。</p></details>
+        <details><summary>住所変更だけで新居の電気は使えますか？</summary><p>引越し先では電気の利用開始手続きが必要です。現在auでんきをご利用中の方は、引越し手続きで旧居の利用停止と新居の利用開始をまとめて申し込めます。</p></details>
+        <details><summary>旧居で使っている電気の停止はどうすればいいですか？</summary><p>旧居で他社の電気をご利用の場合は、現在の電力会社に停止をお申し込みください。auでんきを継続する場合は、引越し手続きで旧居の停止日も指定します。</p></details>
+        <details><summary>引越し日が近いときはどうすればいいですか？</summary><p>お急ぎの場合は、<a href="https://www.au.com/energy/denki/faq/001/">auでんき公式の引越し案内</a>に掲載されているお客さまセンターへご確認ください。</p></details>
+      </section>
+
+      <section class="section closing" id="final-cta" aria-labelledby="closing-title">
+        <h2 id="closing-title">新居の電気を相談する</h2>
+        <p>お引越し先や利用開始日が分かると、スムーズにご案内できます。</p>
+        <a class="button" href="application/">WEB相談フォームへ <span aria-hidden="true">›</span></a>
+        <a class="button button--outline" data-callback href="#callback">電話相談を予約する <span aria-hidden="true">›</span></a>
+      </section>
+      <section class="section callback-section" id="callback" aria-labelledby="callback-title">
+        <h2 id="callback-title">電話相談を予約</h2>
+        <p id="callback-lead">ご希望の時間帯に、担当スタッフからお電話します。</p>
+        <form id="callback-form" action="api/send.php" method="post">
+          <input type="hidden" name="form_type" value="callback">
+          <label class="field">お名前 <b>必須</b><input name="name" autocomplete="name" maxlength="50" required></label>
+          <label class="field">電話番号 <b>必須</b><input type="tel" name="tel" inputmode="tel" autocomplete="tel" maxlength="15" placeholder="例）09012345678" required></label>
+          <label class="field">ご希望の連絡時間帯 <b>必須</b><select name="preferred_time" required>
+            <option value="">選択してください</option>
+            <option>いつでも</option>
+            <option>10:00〜12:00</option>
+            <option>12:00〜15:00</option>
+            <option>15:00〜18:00</option>
+            <option>18:00〜20:00</option>
+          </select></label>
+          <label class="hp-field" aria-hidden="true">この欄は入力不要です<input name="website" tabindex="-1" autocomplete="off"></label>
+          <label class="consent"><input name="consent" type="checkbox" value="yes" required><span><a href="https://shinseikatsu-portal.jp/privacy/" target="_blank" rel="noopener noreferrer">個人情報の取扱い</a>に同意する</span></label>
+          <p class="form-error" id="callback-error" role="alert"></p>
+          <button class="button" type="submit">予約内容を送信する <span aria-hidden="true">›</span></button>
+        </form>
+      </section>
+      <footer class="footer">
+        <p>運営　株式会社新生活ポータル</p>
+        <nav aria-label="運営情報"><a href="https://shinseikatsu-portal.jp/company/">運営会社</a><a href="https://shinseikatsu-portal.jp/privacy/">個人情報の取扱い</a></nav>
+        <small>当ページは引越しに伴う電気の相談窓口です。</small>
+      </footer>
+    </main>
+    <aside class="rail rail--right" aria-label="お問い合わせ">
+      <div class="rail-card"><h2>新居の電気を<br>WEBで相談</h2><p>利用開始も、継続のご相談も。</p><a class="button button--small" href="application/">相談フォームへ <span aria-hidden="true">›</span></a><a class="text-link" href="#area-check">提供エリアを確認</a></div>
+    </aside>
+  </div>
+  <nav class="sticky" id="sticky-cta" aria-label="引越しの受付" hidden>
+    <div class="sticky__actions">
+      <a class="button sticky__area" href="#area-check">エリア確認</a>
+      <div class="sticky__apply">
+        <p class="sticky__campaign"><span aria-hidden="true">✦</span> auひかり新規 最大70,000円還元</p>
+        <a class="button" href="application/">お申し込み</a>
+      </div>
+    </div>
+  </nav>
+  <dialog class="callback-dialog" id="callback-dialog" aria-labelledby="callback-title" aria-describedby="callback-lead">
+    <button class="callback-dialog__close" id="callback-close" type="button" aria-label="電話相談の予約を閉じる">×</button>
+  </dialog>
+</body>
+</html>
