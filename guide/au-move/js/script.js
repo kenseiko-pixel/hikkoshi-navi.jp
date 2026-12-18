@@ -1,3 +1,13 @@
+const moveChoice = document.getElementById('move-choice');
+if (moveChoice && typeof moveChoice.showModal === 'function') {
+  const dismiss = () => moveChoice.close();
+  moveChoice.querySelector('.move-close').addEventListener('click', dismiss);
+  moveChoice.querySelector('.move-home').addEventListener('click', dismiss);
+  if (!location.hash && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') {
+    moveChoice.showModal();
+  }
+}
+
 const LP_CONFIG = {
   lpName: 'au-move',
   carrier: 'auひかり'

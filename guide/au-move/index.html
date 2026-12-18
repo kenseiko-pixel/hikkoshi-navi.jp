@@ -14,7 +14,7 @@
   <meta name="description" content="auひかりの引越し・住所変更をご検討の方へ。新居での提供エリア確認、移転手続き、工事費や新規お申し込みについてご案内します。">
   <title>auひかりの引越し・住所変更｜移転手続きのご相談</title>
   <link rel="icon" type="image/png" sizes="16x16" href="img/favicon.png">
-  <link rel="stylesheet" href="css/styles.css?v=20261211-12">
+  <link rel="stylesheet" href="css/styles.css?v=20261219-2">
 </head>
 <body>
   <!-- Google Tag Manager (noscript) -->
@@ -248,6 +248,21 @@
       <p class="form-submit-error" id="callback-error" role="alert"></p><button class="cta primary" id="callback-submit" type="submit">予約内容を送信する <span aria-hidden="true">›</span></button><p class="callback-dialog__note">受付後、担当スタッフよりご連絡します。</p>
     </form>
   </dialog>
-  <script src="js/script.js?v=20261119-2"></script>
+  <dialog id="move-choice" aria-labelledby="move-question">
+    <button type="button" class="move-close" aria-label="閉じてauひかりのページを見る">×</button>
+    <p class="move-label">お引越し・住所変更</p>
+    <h2 id="move-question" tabindex="-1" autofocus>どちらをご希望ですか？</h2>
+    <button type="button" class="move-option move-home">
+      <svg aria-hidden="true" viewBox="0 0 32 32"><path d="M2 15 16 3l14 12M6 12v16h20V12M10 17q6-5 12 0m-9 3q3-2.5 6 0m-3 3h.1"/></svg>
+      <span>おうちのネットの引越し<small>auひかりのエリア確認・移転相談</small></span>
+      <svg aria-hidden="true" viewBox="0 0 20 20"><path d="m7 4 6 6-6 6"/></svg>
+    </button>
+    <a class="move-option" href="https://www.au.com/support/faq/details/00/0000/000019/pg00001911/" referrerpolicy="no-referrer">
+      <svg aria-hidden="true" viewBox="0 0 32 32"><rect x="8" y="2" width="16" height="28" rx="3"/><path d="M14 6h4m-3 20h2"/></svg>
+      <span>スマホのみの住所変更<small>My auでの変更方法を見る（au公式）</small></span>
+      <svg aria-hidden="true" viewBox="0 0 20 20"><path d="M8 4H3v13h13v-5M10 2h8v8m0-8L9 11"/></svg>
+    </a>
+  </dialog>
+  <script src="js/script.js?v=20261219-1"></script>
 </body>
 </html>
